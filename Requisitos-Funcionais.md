@@ -1,5 +1,6 @@
 -> A seguir são apresentados os requisitos funcionais do sistema, descrevendo as funcionalidades que devem ser implementadas para atender às necessidades dos usuários.
 
+
 RF01 – Cadastro de pessoa assistida
 
 O sistema deve permitir que o usuário adicione uma pessoa que necessita de cuidados, armazenando suas informações básicas.
@@ -13,6 +14,7 @@ Dado que o usuário esteja na tela de cadastro
 Quando enviar as informações da pessoa
 Então o sistema deve registrar o indivíduo assistido.
 
+
 RF02 – Registro de informações do assistido
 
 O sistema deve permitir que o usuário adicione datas, horários, notas importantes, imagens e medicamentos relacionados ao indivíduo assistido.
@@ -25,6 +27,7 @@ Critério de aceitação:
 Dado que o usuário esteja logado e tenha selecionado um indivíduo assistido
 Quando ele adicionar data, horário, notas, imagens ou medicamentos
 Então o sistema deve salvar essas informações vinculadas ao assistido.
+
 
 RF03 – Notificação de eventos
 
@@ -43,6 +46,7 @@ Dado que exista um evento com data e horário
 Quando chegar 1 hora antes desse evento
 Então o sistema deve notificar os cuidadores.
 
+
 RF04 – Gerenciamento de cuidadores
 
 O sistema deve permitir que o indivíduo assistido tenha mais de um cuidador.
@@ -55,6 +59,7 @@ Critérios de aceitação:
 Dado que o administrador esteja gerenciando uma pessoa assistida
 Quando o administrador convidar outro cuidador
 Então o sistema deve permitir que o convidado tenha acesso às informações da pessoa assistida.
+
 
 RF05 – Visualização de informações do assistido
 
@@ -73,6 +78,7 @@ Dado que existam registros de eventos, medicamentos ou notas
 Quando o usuário acessar o perfil do assistido
 Então o sistema deve apresentar esses registros organizados cronologicamente.
 
+
 RF06 – Edição de informações
 
 O sistema deve permitir que o usuário edite informações previamente cadastradas relacionadas ao indivíduo assistido.
@@ -89,6 +95,7 @@ Então o sistema deve permitir a alteração dos dados.
 Dado que o usuário tenha modificado as informações
 Quando ele confirmar a edição
 Então o sistema deve atualizar os dados no sistema.
+
 
 RF07 – Exclusão de registros
 
@@ -107,6 +114,7 @@ Dado que o usuário confirme a exclusão
 Quando o sistema processar a solicitação
 Então o sistema deve remover o registro.
 
+
 RF08 – Recuperação de senha
 
 O sistema deve permitir que o usuário recupere a senha de acesso por meio do e-mail cadastrado.
@@ -124,6 +132,7 @@ Dado que o usuário receba o link de redefinição
 Quando ele acessar o link e cadastrar uma nova senha
 Então o sistema deve atualizar a senha do usuário no sistema.
 
+
 RF09 – Autenticação de usuário
 
 O sistema deve permitir que o usuário realize login utilizando suas credenciais cadastradas.
@@ -140,6 +149,7 @@ Então o sistema deve permitir o acesso às funcionalidades do sistema.
 Dado que o usuário informe credenciais inválidas
 Quando tentar realizar login
 Então o sistema deve impedir o acesso e informar que os dados estão incorretos.
+
 
 RF10 – Gerenciamento de múltiplos assistidos
 
