@@ -1,6 +1,6 @@
-Personas: Cuidador e Administrador
+## Personas: Cuidador e Administrador
 
-História do usuário - Cuidador:
+### História do usuário - Cuidador:
 
 HU1 -  
 Eu como cuidador  
@@ -42,7 +42,7 @@ Eu como cuidador
 Quero adicionar outros usuários ao dependente   
 Para que outras pessoas possam se responsabilizar pelo cuidado da mesma pessoa.
 
-História do usuário - Administrador:
+### História do usuário - Administrador:
 
 HU9 -  
 Eu como administrador  
