@@ -1,0 +1,5 @@
+- Unificar as principais informações de cuidado em uma única plataforma;
+- Permitir acesso e controle de múltiplos usuários;
+- Servir como plataforma principal para informações, evitando perdas ou esquecimentos;
+- Emitir alertas e alarmes sobre datas e horas;
+- Ter uma interface fácil e limpa para uso de todos os membros de uma família, independente da idade.
