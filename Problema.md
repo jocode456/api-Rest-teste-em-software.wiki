@@ -1,0 +1,1 @@
+A manutenção de uma pessoa que necessita de cuidados é dificultada pelo uso de vários aplicativos ou sites diferentes, além de informações guardadas em papéis e de difícil acesso de múltiplas pessoas que realizam o cuidado
