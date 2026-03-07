@@ -1,4 +1,4 @@
-# Welcome to the HealtTrack!
+# Welcome to the HealthTrack!
 
 ## Sistema de Organização de Cuidados Compartilhados
 
