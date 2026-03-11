@@ -1,4 +1,4 @@
-	Atributo									Justificativa
+	Atributo - Justificativa
 Nome do usuário - Permite identificar quem está utilizando o sistema e quem registrou determinada informação.
 Tipo de usuário (familiar, cuidador, responsável) - Define o papel de cada pessoa no sistema e pode ajudar a controlar permissões de acesso.
 Contato do usuário (telefone ou e-mail) - Facilita a comunicação entre os responsáveis e pode ser usado para notificações e alertas.
