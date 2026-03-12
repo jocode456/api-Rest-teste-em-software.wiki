@@ -1,20 +1,17 @@
-	Atributo - Justificativa
-Nome do usuário - Permite identificar quem está utilizando o sistema e quem registrou determinada informação.
+1. Introdução
 
-Tipo de usuário (familiar, cuidador, responsável) - Define o papel de cada pessoa no sistema e pode ajudar a controlar permissões de acesso.
+  Este documento apresenta o Plano de Qualidade do projeto _HealthTrack_, desenvolvido para centralizar e organizar informações relacionadas ao cuidado de uma pessoa, facilitando a comunicação e a coordenação entre familiares, cuidadores e responsáveis. 
 
-Contato do usuário (telefone ou e-mail) - Facilita a comunicação entre os responsáveis e pode ser usado para notificações e alertas.
+O plano é baseado no modelo de qualidade definido pela norma ISO/IEC 25010, que estabelece características e subcaracterísticas para a avaliação da qualidade de software. O objetivo é definir os atributos de qualidade relevantes, métricas mensuráveis, metodologias de validação e ferramentas utilizadas para medição, garantindo que o sistema cumpra os padrões de qualidade estabelecidos.
 
-Nome da pessoa cuidada - Identifica o paciente ou pessoa que está recebendo os cuidados dentro do sistema.
+2. Atributos de qualidade e justificativas
 
-Data e horário dos compromissos - Permite organizar consultas médicas, tarefas e outras atividades importantes no tempo correto.
+- Usabilidade - Interaction Capability (facilidade de uso) 
 
-Descrição do compromisso ou tarefa - Explica qual atividade precisa ser realizada (consulta, medicamento, acompanhamento, etc.).
+  O sistema deve ser fácil de aprender e utilizar, permitindo que familiares e cuidadores registrem compromissos, medicamentos e observações de forma rápida e intuitiva. Uma boa usabilidade reduz erros de uso e melhora a experiência do usuário.
 
-Horário de medicamentos	- Ajuda a garantir que os remédios sejam administrados no momento correto.
+- Segurança - Security (controle de acesso autorizado)
 
-Observações ou anotações - Permite registrar informações importantes sobre o estado da pessoa cuidada ou eventos relevantes.
+  O sistema deve garantir a proteção das informações e controle de acesso, permitindo que apenas usuários autorizados visualizem ou modifiquem os dados. Isso é importante para proteger dados pessoais da pessoa cuidada.
 
-Alertas ou lembretes - Garante que os usuários recebam notificações sobre compromissos ou horários importantes.
 
-Data de registro ou atualização - Permite saber quando uma informação foi adicionada ou modificada no sistema.
