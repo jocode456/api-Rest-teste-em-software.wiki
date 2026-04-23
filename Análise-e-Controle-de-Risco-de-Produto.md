@@ -7,7 +7,7 @@ Ocorrência (O): 1 (raro) até 10 (frequente)
 Detecção (D): 1 (fácil detectar) até 10 (difícil detectar)
 RPN = S × O × D
 
-# | Função     | Modo de Falha              | Efeito                  | Causa                         | S | O | D | RPN | Ação
+0 | Função     | Modo de Falha              | Efeito                  | Causa                         | S | O | D | RPN | Ação
 1 | Login      | Falha de autenticação      | Usuário não acessa      | Senha incorreta não tratada   | 7 | 5 | 4 | 140 | Validação de credenciais
 2 | Login      | Token inválido             | Sessão quebrada         | Erro no backend               | 8 | 4 | 5 | 160 | Teste de geração de token
 3 | Cadastro   | Dados incompletos          | Erro no sistema         | Validação ausente             | 6 | 6 | 3 | 108 | Validação frontend
