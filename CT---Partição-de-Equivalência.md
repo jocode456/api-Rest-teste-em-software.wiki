@@ -16,7 +16,8 @@ Resultado Esperado: Apenas e-mails da classe válida devem permitir a tentativa 
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-002Nome do Teste: Validação de Dosagem de Medicamento
+TC-002
+Nome do Teste: Validação de Dosagem de Medicamento
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF02 (Registro de informações), RdN06
 
@@ -32,7 +33,8 @@ Resultado Esperado: O sistema bloqueia classes inválidas e exige dosagem positi
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-003Nome do Teste: Cadastro de Data de Nascimento do Assistido
+TC-003
+Nome do Teste: Cadastro de Data de Nascimento do Assistido
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF01 (Cadastro de pessoa assistida)
 
@@ -48,7 +50,8 @@ Resultado Esperado: O sistema deve recusar qualquer data da classe inválida (fu
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-004Nome do Teste: Formato de Imagem de Exames (Upload)
+TC-004
+Nome do Teste: Formato de Imagem de Exames (Upload)
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF02 (Registro de informações), F11
 
@@ -64,7 +67,8 @@ Resultado Esperado: Classes inválidas disparam erro de "formato não suportado"
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-005Nome do Teste: Validação de Senha Forte no Cadastro
+TC-005
+Nome do Teste: Validação de Senha Forte no Cadastro
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF08 (Recuperação de senha), F3
 
@@ -80,7 +84,8 @@ Resultado Esperado: Classes inválidas são rejeitadas por motivos de segurança
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-006Nome do Teste: Agendamento de Horário de Medicamento
+TC-006
+Nome do Teste: Agendamento de Horário de Medicamento
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF03 (Notificação de eventos)
 
@@ -96,7 +101,8 @@ Resultado Esperado: O sistema só agenda horários correspondentes a relógios v
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-007Nome do Teste: Limite de Tamanho de Notas do Diário
+TC-007
+Nome do Teste: Limite de Tamanho de Notas do Diário
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF02 (Registro de informações)
 
@@ -112,7 +118,8 @@ Resultado Esperado: O sistema impede a criação de notas vazias (inválidas).
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-008Nome do Teste: Validação de Tamanho do Nome do Assistido
+TC-008
+Nome do Teste: Validação de Tamanho do Nome do Assistido
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF01 (Cadastro de pessoa assistida)
 
@@ -128,7 +135,8 @@ Resultado Esperado: O sistema deve exigir nomes reais, rejeitando a classe invá
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-009Nome do Teste: Atribuição de Perfil de Usuário
+TC-009
+Nome do Teste: Atribuição de Perfil de Usuário
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF04 (Gerenciamento de cuidadores), RdN02
 
@@ -144,7 +152,8 @@ Resultado Esperado: O sistema barra o convite se o perfil pertencer à classe in
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-010Nome do Teste: Obrigatoriedade de Unidade de Medida
+TC-010
+Nome do Teste: Obrigatoriedade de Unidade de Medida
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF02, RdN06
 
@@ -160,7 +169,8 @@ Resultado Esperado: Conforme a RdN06, o sistema não aceita medicamentos sem uni
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-011Nome do Teste: Restrição de Tempo para Antecipar Medicamento
+TC-011
+Nome do Teste: Restrição de Tempo para Antecipar Medicamento
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RdN04 (Janela de Segurança)
 
@@ -176,7 +186,8 @@ Resultado Esperado: Classes inválidas disparam bloqueio visando evitar overdose
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-012Nome do Teste: Bloqueio de Imutabilidade do Histórico
+TC-012
+Nome do Teste: Bloqueio de Imutabilidade do Histórico
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF07, RdN07 (Imutabilidade)
 
@@ -192,7 +203,8 @@ Resultado Esperado: O sistema oculta ou desabilita o botão de exclusão para a 
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-013Nome do Teste: Formato de Telefone para Cuidador
+TC-013
+Nome do Teste: Formato de Telefone para Cuidador
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF04 (Gerenciamento de cuidadores)
 
@@ -208,7 +220,8 @@ Resultado Esperado: O sistema higieniza ou rejeita as classes inválidas, exigin
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-TC-014Nome do Teste: Tratamento de E-mail de Recuperação Inexistente
+TC-014
+Nome do Teste: Tratamento de E-mail de Recuperação Inexistente
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF08 (Recuperação de senha)
 
