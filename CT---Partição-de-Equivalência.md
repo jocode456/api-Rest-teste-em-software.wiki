@@ -1,5 +1,6 @@
-Casos de Teste - Partição de Equivalência
-TC-001Nome do Teste: Validação de formato de E-mail no Login
+# Casos de Teste - Partição de Equivalência
+TC-001
+Nome do Teste: Validação de formato de E-mail no Login
 Técnica Aplicada: Partição de Equivalência
 Rastreabilidade: RF09 (Autenticação), F1, F2
 
