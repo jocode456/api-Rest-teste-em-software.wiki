@@ -11,6 +11,7 @@ Preencher demais campos obrigatórios.
 Salvar.
 
 Resultado Esperado: O sistema deve aceitar o cadastro, pois 2 é o limite mínimo válido.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-002
@@ -25,6 +26,7 @@ Inserir "A" no campo Nome.
 Tentar salvar.
 
 Resultado Esperado: O sistema deve rejeitar o cadastro por estar abaixo do mínimo permitido.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-003
@@ -39,6 +41,7 @@ Inserir nome de 100 caracteres no campo Nome.
 Salvar.
 
 Resultado Esperado: O sistema deve aceitar o cadastro, pois 100 é o limite máximo válido.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-004
@@ -53,6 +56,7 @@ Inserir nome de 101 caracteres no campo Nome.
 Tentar salvar.
 
 Resultado Esperado: O sistema deve rejeitar o cadastro por exceder o limite máximo.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-005
@@ -67,6 +71,7 @@ Inserir "X" no campo de nota.
 Clicar em "Adicionar Nota".
 
 Resultado Esperado: O sistema deve aceitar a nota com 1 caractere (limite mínimo válido).
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-006
@@ -81,6 +86,7 @@ Deixar o campo em branco.
 Clicar em "Adicionar Nota".
 
 Resultado Esperado: O sistema deve bloquear a criação e exibir mensagem de campo obrigatório.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-007
@@ -95,6 +101,7 @@ Inserir texto de 500 caracteres.
 Clicar em "Adicionar Nota".
 
 Resultado Esperado: O sistema deve aceitar a nota de 500 caracteres (limite máximo válido).
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-008
@@ -109,6 +116,7 @@ Inserir texto de 501 caracteres.
 Clicar em "Adicionar Nota".
 
 Resultado Esperado: O sistema deve bloquear ou truncar a nota, impedindo o envio acima de 500 caracteres.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-009
@@ -123,6 +131,7 @@ Inserir "00:00" no campo de horário do medicamento.
 Salvar.
 
 Resultado Esperado: O sistema deve aceitar 00:00 como horário válido (limite inferior do dia).
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-010
@@ -137,6 +146,7 @@ Tentar inserir horário inválido.
 Tentar salvar.
 
 Resultado Esperado: O sistema deve rejeitar o horário por ser inválido.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-011
@@ -151,6 +161,7 @@ Inserir "23:59" no campo de horário.
 Salvar.
 
 Resultado Esperado: O sistema deve aceitar 23:59 como horário válido (limite superior do dia).
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-012
@@ -165,6 +176,7 @@ Inserir "24:00" no campo de horário.
 Tentar salvar.
 
 Resultado Esperado: O sistema deve rejeitar "24:00" por ser fora do intervalo válido de um relógio.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-013
@@ -178,6 +190,7 @@ Passos para Execução:
 Com 30 minutos exatos de antecedência, tentar marcar como "Tomado".
 
 Resultado Esperado: O sistema deve aceitar a marcação, pois 30 minutos é o limite permitido pela RdN04.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-014
@@ -191,6 +204,7 @@ Passos para Execução:
 Com 31 minutos de antecedência, tentar marcar como "Tomado".
 
 Resultado Esperado: O sistema deve bloquear a marcação, pois ultrapassa o limite de 30 minutos da RdN04.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-015
@@ -204,6 +218,7 @@ Passos para Execução:
 Com 29 minutos de antecedência, tentar marcar como "Tomado".
 
 Resultado Esperado: O sistema deve aceitar, pois 29 minutos está dentro da janela permitida.
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 BVA-016
@@ -218,4 +233,5 @@ Localizar nota criada há exatamente 60 minutos.
 Clicar em "Excluir".
 
 Resultado Esperado: O sistema deve bloquear a exclusão, pois 60 minutos é o limite da RdN07 (não pode ser excluída após 1 hora).
+
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
