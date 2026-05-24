@@ -1,4 +1,4 @@
-BVA-001
+**BVA-001**
 Nome do Teste: Nome do Assistido — Comprimento Mínimo Válido (2 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
@@ -15,7 +15,7 @@ Resultado Esperado: O sistema deve aceitar o cadastro, pois 2 é o limite mínim
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-002
+**BVA-002**
 Nome do Teste: Nome do Assistido — Abaixo do Mínimo (1 caractere)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
@@ -31,7 +31,7 @@ Resultado Esperado: O sistema deve rejeitar o cadastro por estar abaixo do míni
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-003
+**BVA-003**
 Nome do Teste: Nome do Assistido — Comprimento Máximo Válido (100 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
@@ -47,7 +47,7 @@ Resultado Esperado: O sistema deve aceitar o cadastro, pois 100 é o limite máx
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-004
+**BVA-004**
 Nome do Teste: Nome do Assistido — Acima do Máximo (101 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
@@ -63,7 +63,7 @@ Resultado Esperado: O sistema deve rejeitar o cadastro por exceder o limite máx
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-005
+**BVA-005**
 Nome do Teste: Nota do Diário — Comprimento Mínimo Válido (1 caractere)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
@@ -79,7 +79,7 @@ Resultado Esperado: O sistema deve aceitar a nota com 1 caractere (limite mínim
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-006
+**BVA-006**
 Nome do Teste: Nota do Diário — Abaixo do Mínimo (0 caracteres / vazio)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
@@ -95,7 +95,7 @@ Resultado Esperado: O sistema deve bloquear a criação e exibir mensagem de cam
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-007
+**BVA-007**
 Nome do Teste: Nota do Diário — Comprimento Máximo Válido (500 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
@@ -111,7 +111,7 @@ Resultado Esperado: O sistema deve aceitar a nota de 500 caracteres (limite máx
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-008
+**BVA-008**
 Nome do Teste: Nota do Diário — Acima do Máximo (501 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
@@ -127,7 +127,7 @@ Resultado Esperado: O sistema deve bloquear ou truncar a nota, impedindo o envio
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-009
+**BVA-009**
 Nome do Teste: Horário de Medicamento — Limite Inferior Válido (00:00)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
@@ -143,7 +143,7 @@ Resultado Esperado: O sistema deve aceitar 00:00 como horário válido (limite i
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-010
+**BVA-010**
 Nome do Teste: Horário de Medicamento — Abaixo do Limite Inferior (horário negativo)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
@@ -159,7 +159,7 @@ Resultado Esperado: O sistema deve rejeitar o horário por ser inválido.
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-011
+**BVA-011**
 Nome do Teste: Horário de Medicamento — Limite Superior Válido (23:59)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
@@ -175,7 +175,7 @@ Resultado Esperado: O sistema deve aceitar 23:59 como horário válido (limite s
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-012
+**BVA-012**
 Nome do Teste: Horário de Medicamento — Acima do Limite Superior (24:00)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
@@ -191,7 +191,7 @@ Resultado Esperado: O sistema deve rejeitar "24:00" por ser fora do intervalo v�
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-013
+**BVA-013**
 Nome do Teste: Janela de Segurança de Medicamento — Exatamente 30 minutos antes
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN04, TC-011
@@ -206,7 +206,7 @@ Resultado Esperado: O sistema deve aceitar a marcação, pois 30 minutos é o li
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-014
+**BVA-014**
 Nome do Teste: Janela de Segurança de Medicamento — 31 minutos antes (bloqueado)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN04, TC-011]
@@ -221,7 +221,7 @@ Resultado Esperado: O sistema deve bloquear a marcação, pois ultrapassa o limi
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-015
+**BVA-015**
 Nome do Teste: Janela de Segurança de Medicamento — 29 minutos antes (aceito)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN04, TC-011
@@ -236,7 +236,7 @@ Resultado Esperado: O sistema deve aceitar, pois 29 minutos está dentro da jane
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
-BVA-016
+**BVA-016**
 Nome do Teste: Imutabilidade do Histórico — Exatamente 60 minutos após criação (bloqueado)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN07, TC-012
