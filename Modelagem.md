@@ -1,6 +1,6 @@
 # Modelagem de Casos de Teste
 
-Nesta seção, estão documentados os casos de teste modelados utilizando técnicas de caixa preta, conforme os Requisitos Funcionais e a Análise de Risco (FMEA.
+Nesta seção, estão documentados os casos de teste modelados utilizando técnicas de caixa preta, conforme os Requisitos Funcionais e a Análise de Risco (FMEA).
 
 páginas filhas abaixo para visualizar os testes de cada técnica:
 
