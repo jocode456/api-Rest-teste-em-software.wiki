@@ -236,3 +236,42 @@ Passos para Execução: 1. Inserir e-mail testado. 2. Solicitar link.
 Resultado Esperado: O sistema exibe mensagem genérica ou erro avisando que a classe inválida não possui cadastro.
 
 Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
+
+
+TC-015
+Nome do Teste: Validação do Campo de Peso do Assistido
+Técnica Aplicada: Partição de Equivalência
+Rastreabilidade: RF01 (Cadastro de pessoa assistida)
+
+Pré-condições: Usuário logado e na tela de registro de informações físicas do assistido.
+
+Dados de Entrada: * Classe Válida: Valores numéricos positivos (ex: 75.5).
+
+Classe Inválida: Valores negativos ou zero (ex: -10 ou 0).
+
+Passos para Execução: 1. Acessar o formulário do assistido.
+2. Preencher o campo de peso com o valor testado.
+3. Clicar em "Salvar".
+
+Resultado Esperado: O sistema deve salvar com sucesso os pesos válidos e rejeitar valores da classe inválida, exibindo erro de preenchimento.
+
+Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
+
+TC-016
+Nome do Teste: Registro de Frequência Cardíaca (Sinais Vitais)
+Técnica Aplicada: Partição de Equivalência
+Rastreabilidade: RF02 (Registro de informações), RdN08
+
+Pré-condições: Cuidador acessando a tela de registro de sinais vitais do paciente.
+
+Dados de Entrada: * Classe Válida: Valores inteiros positivos correspondentes a batimentos por minuto (ex: 80).
+
+Classe Inválida: Valores alfabéticos ou negativos (ex: oitenta ou -5).
+
+Passos para Execução: 1. Selecionar a opção "Frequência Cardíaca".
+2. Inserir o dado testado no campo de valor.
+3. Confirmar o registro.
+
+Resultado Esperado: O sistema aceita a classe válida. Para a classe inválida, o sistema bloqueia a ação e informa que apenas números positivos são permitidos.
+
+Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
