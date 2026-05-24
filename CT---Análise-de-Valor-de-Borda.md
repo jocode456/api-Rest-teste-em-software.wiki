@@ -2,6 +2,7 @@ BVA-001
 Nome do Teste: Nome do Assistido — Comprimento Mínimo Válido (2 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
+
 Pré-condições: Usuário na tela de cadastro de assistido.
 Dados de Entrada: Nome com exatamente 2 letras (ex: "Li").
 Passos para Execução:
@@ -18,6 +19,7 @@ BVA-002
 Nome do Teste: Nome do Assistido — Abaixo do Mínimo (1 caractere)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
+
 Pré-condições: Usuário na tela de cadastro de assistido.
 Dados de Entrada: Nome com exatamente 1 letra (ex: "A").
 Passos para Execução:
@@ -33,6 +35,7 @@ BVA-003
 Nome do Teste: Nome do Assistido — Comprimento Máximo Válido (100 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
+
 Pré-condições: Usuário na tela de cadastro de assistido.
 Dados de Entrada: Nome com exatamente 100 letras.
 Passos para Execução:
@@ -48,6 +51,7 @@ BVA-004
 Nome do Teste: Nome do Assistido — Acima do Máximo (101 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF01, TC-008
+
 Pré-condições: Usuário na tela de cadastro de assistido.
 Dados de Entrada: Nome com 101 letras.
 Passos para Execução:
@@ -63,6 +67,7 @@ BVA-005
 Nome do Teste: Nota do Diário — Comprimento Mínimo Válido (1 caractere)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
+
 Pré-condições: Usuário na tela de criação de nota.
 Dados de Entrada: Nota com exatamente 1 caractere (ex: "X").
 Passos para Execução:
@@ -78,6 +83,7 @@ BVA-006
 Nome do Teste: Nota do Diário — Abaixo do Mínimo (0 caracteres / vazio)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
+
 Pré-condições: Usuário na tela de criação de nota.
 Dados de Entrada: Campo de nota completamente vazio.
 Passos para Execução:
@@ -93,6 +99,7 @@ BVA-007
 Nome do Teste: Nota do Diário — Comprimento Máximo Válido (500 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
+
 Pré-condições: Usuário na tela de criação de nota.
 Dados de Entrada: Nota com exatamente 500 caracteres.
 Passos para Execução:
@@ -108,6 +115,7 @@ BVA-008
 Nome do Teste: Nota do Diário — Acima do Máximo (501 caracteres)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, TC-007
+
 Pré-condições: Usuário na tela de criação de nota.
 Dados de Entrada: Nota com 501 caracteres.
 Passos para Execução:
@@ -123,6 +131,7 @@ BVA-009
 Nome do Teste: Horário de Medicamento — Limite Inferior Válido (00:00)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
+
 Pré-condições: Cuidador cadastrando horário de medicamento.
 Dados de Entrada: Horário "00:00".
 Passos para Execução:
@@ -138,6 +147,7 @@ BVA-010
 Nome do Teste: Horário de Medicamento — Abaixo do Limite Inferior (horário negativo)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
+
 Pré-condições: Cuidador cadastrando horário de medicamento.
 Dados de Entrada: Horário "-01:00" ou "23:60".
 Passos para Execução:
@@ -153,6 +163,7 @@ BVA-011
 Nome do Teste: Horário de Medicamento — Limite Superior Válido (23:59)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
+
 Pré-condições: Cuidador cadastrando horário de medicamento.
 Dados de Entrada: Horário "23:59".
 Passos para Execução:
@@ -168,6 +179,7 @@ BVA-012
 Nome do Teste: Horário de Medicamento — Acima do Limite Superior (24:00)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RF02, RF03, TC-006
+
 Pré-condições: Cuidador cadastrando horário de medicamento.
 Dados de Entrada: Horário "24:00".
 Passos para Execução:
@@ -183,6 +195,7 @@ BVA-013
 Nome do Teste: Janela de Segurança de Medicamento — Exatamente 30 minutos antes
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN04, TC-011
+
 Pré-condições: Medicamento agendado para um horário futuro.
 Dados de Entrada: Confirmação feita exatamente 30 minutos antes do horário agendado.
 Passos para Execução:
@@ -196,7 +209,8 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 BVA-014
 Nome do Teste: Janela de Segurança de Medicamento — 31 minutos antes (bloqueado)
 Técnica Aplicada: Análise de Valor de Borda
-Rastreabilidade: RdN04, TC-011
+Rastreabilidade: RdN04, TC-011]
+
 Pré-condições: Medicamento agendado para um horário futuro.
 Dados de Entrada: Confirmação feita com 31 minutos de antecedência.
 Passos para Execução:
@@ -211,6 +225,7 @@ BVA-015
 Nome do Teste: Janela de Segurança de Medicamento — 29 minutos antes (aceito)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN04, TC-011
+
 Pré-condições: Medicamento agendado para um horário futuro.
 Dados de Entrada: Confirmação feita com 29 minutos de antecedência.
 Passos para Execução:
@@ -225,6 +240,7 @@ BVA-016
 Nome do Teste: Imutabilidade do Histórico — Exatamente 60 minutos após criação (bloqueado)
 Técnica Aplicada: Análise de Valor de Borda
 Rastreabilidade: RdN07, TC-012
+
 Pré-condições: Nota de evolução criada há exatamente 60 minutos.
 Dados de Entrada: Tentativa de exclusão de nota com 60 minutos de existência.
 Passos para Execução:
