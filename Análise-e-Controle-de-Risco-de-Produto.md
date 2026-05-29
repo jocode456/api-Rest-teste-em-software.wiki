@@ -1,9 +1,8 @@
-# Análise e Controle de Risco de Produto
 ## Escalas Utilizadas
  
-Severidade (S): 1 = baixa até 10 = crítica 
-Ocorrência (O): 1 = rara até 10 = frequente 
-Detecção (D): 1 = fácil detectar até 10 = difícil detectar 
+Severidade (S): 1 = baixa até 10 = crítica    
+Ocorrência (O): 1 = rara até 10 = frequente   
+Detecção (D): 1 = fácil detectar até 10 = difícil detectar   
  
 RPN = S × O × D 
  
