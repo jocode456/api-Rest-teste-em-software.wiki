@@ -1,6 +1,8 @@
-# 1. Introdução
+# Metodologia para validação do índice obtido
+## 2. Descrição das métricas utilizadas 
+---  
 
-# 2. Nessa segunda parte do documento, serão descritas as formas que decidimos provar que nossas metas são possíveis, por meio de testes que medirão de forma objetiva se os atributos de qualidade estabelecidos estão sendo atendidos durante os testes do sistema.
+Nessa segunda parte do documento, serão descritas as formas que decidimos provar que nossas metas são possíveis, por meio de testes que medirão de forma objetiva se os atributos de qualidade estabelecidos estão sendo atendidos durante os testes do sistema.     
 
 - Usabilidade 
 separaremos um grupo de pessoas, divididos em idades distintas, de jovens, adultos e idosos. E verificaremos se obtemos uma taxa de sucesso de 80% de facilidade do uso em cada grupo sendo essa taxa calculada por: 
@@ -27,7 +29,9 @@ Devemos conseguir implementar ao menos 80% das funcionalidades pensadas nos requ
 
 **Calculo da funcionalidade = (Funcionalidades implementadas / funcionalidades pensadas) * 100**
 
-# 3.Ferramentas ou Procedimentos de Medição
+---
+## 3.Ferramentas ou Procedimentos de Medição
+--- 
 
 Para verificar se os atributos de qualidade definidos estão sendo atendidos, serão utilizados diferentes procedimentos de medição e ferramentas de avaliação durante os testes do sistema. Cada atributo será analisado por meio de métodos específicos que permitam coletar dados objetivos e mensuráveis.
 
