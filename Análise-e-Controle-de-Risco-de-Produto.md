@@ -7,7 +7,7 @@ Detecção (D): 1 = fácil detectar até 10 = difícil detectar
  
 RPN = S × O × D 
  
-##Tabela FMEA 
+## Tabela FMEA 
 
 | # | Função | Modo de Falha | Efeito | Causa | S | O | D | RPN | Ação |
 |---|---|---|---|---|---|---|---|---|---|
