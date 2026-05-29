@@ -1,7 +1,5 @@
 # Metodologia para validação do índice obtido
 ## 2. Descrição das métricas utilizadas 
----  
-
 Nessa segunda parte do documento, serão descritas as formas que decidimos provar que nossas metas são possíveis, por meio de testes que medirão de forma objetiva se os atributos de qualidade estabelecidos estão sendo atendidos durante os testes do sistema.     
 
 - Usabilidade 
@@ -29,13 +27,11 @@ Devemos conseguir implementar ao menos 80% das funcionalidades pensadas nos requ
 
 **Calculo da funcionalidade = (Funcionalidades implementadas / funcionalidades pensadas) * 100**
 
----
 ## 3.Ferramentas ou Procedimentos de Medição
---- 
 
 Para verificar se os atributos de qualidade definidos estão sendo atendidos, serão utilizados diferentes procedimentos de medição e ferramentas de avaliação durante os testes do sistema. Cada atributo será analisado por meio de métodos específicos que permitam coletar dados objetivos e mensuráveis.
 
-Usabilidade
+### Usabilidade
 
 A medição da usabilidade será realizada por meio de testes com usuários reais. Será formado um grupo de participantes dividido em três faixas etárias: jovens, adultos e idosos.
 
@@ -47,7 +43,7 @@ Taxa de sucesso em porcentagem = (Usuários que completaram a tarefa / Usuários
 
 O objetivo é atingir pelo menos 80% de sucesso em cada grupo etário, indicando que o sistema possui uma interface fácil de utilizar para diferentes perfis de usuários.
 
-Segurança
+### Segurança
 
 A segurança será avaliada por meio de testes de autenticação e controle de acesso. Serão realizados testes com logins e senhas incorretos, incluindo variações de letras maiúsculas e minúsculas (CAPS), caracteres errados ou incompletos.
 
@@ -61,7 +57,7 @@ Serão realizados 20 testes para cada cenário de segurança, sendo:
 
 Os resultados serão registrados e analisados. Caso algum teste permita acesso indevido ou apresente falha de segurança, o problema será corrigido e os testes serão repetidos até que se obtenha 100% de sucesso na proteção do sistema.
 
-Desempenho
+### Desempenho
 
 O desempenho será medido utilizando ferramentas de medição de tempo de carregamento do sistema.
 
@@ -81,7 +77,7 @@ páginas com dados completos do usuário (notas, datas, registros etc.)
 
 O tempo será contado a partir do momento em que ocorre a transição de uma página para outra. O requisito estabelecido é que todas as páginas devem carregar em até 3 segundos, independentemente da quantidade de informações exibidas.
 
-Confiabilidade
+### Confiabilidade
 
 A confiabilidade do sistema será medida através da taxa de falhas observadas durante os testes.
 
