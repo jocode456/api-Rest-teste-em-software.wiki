@@ -72,3 +72,19 @@ Modo de falha: 33, 34
 Teste de Stress
 Descrição: Levar sistema ao limite
 Modo de falha: 35
+
+Teste de Recuperação de Senha
+Descrição: Validar o fluxo completo de redefinição de senha, verificando expiração do link e feedback exibido ao usuário
+Modo de falha: 36
+
+Teste de Convite de Cuidador
+Descrição: Verificar envio e recebimento do convite por e-mail, incluindo cenários de falha na entrega e reenvio
+Modo de falha: 37
+
+Teste de Registro de Medicamentos
+Descrição: Validar cadastro de medicamentos verificando duplicidade de registros e consistência dos dados salvos
+Modo de falha: 38
+
+Teste de Confirmação de Edição e Exclusão
+Descrição: Verificar se o sistema exibe modal de confirmação antes de salvar edições e antes de excluir registros do assistido
+Modo de falha: 39, 40
