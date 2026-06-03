@@ -127,5 +127,42 @@ Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserçõe
 Evidência: 
 <img width="1197" height="734" alt="image" src="https://github.com/user-attachments/assets/e0f6cd05-9b8f-488d-b953-5e52a15244ff" />
 
+iD do Teste: CT08
+Funcionalidade: Login de Usuário (POST /login)
+Técnica Aplicada: Tabela de Decisão (Cenário: E-mail Não Cadastrado)
+Objetivo: Verificar se a API bloqueia o acesso e retorna erro genérico de credenciais quando o usuário tenta realizar login com um e-mail que não existe no banco de dados.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /login.
+
+Inserir no formato JSON um e-mail aleatório não cadastrado (ex: usuariofantasma@email.com) e qualquer senha.
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Credenciais incorretas" (para não revelar se o erro foi no e-mail ou na senha, como boa prática de segurança).
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1088" height="673" alt="image" src="https://github.com/user-attachments/assets/d5a87fc3-83f1-454d-a6dc-6d9efe38d908" />
+
+
+ID do Teste: CT09
+Funcionalidade: Login de Usuário (POST /login)
+Técnica Aplicada: Tabela de Decisão (Cenário: Campos em Branco/Obrigatórios)
+Objetivo: Verificar se a API impede a tentativa de login e retorna erro de validação quando o usuário tenta enviar a requisição com campos obrigatórios vazios.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /login.
+
+Inserir no formato JSON o campo de e-mail e senha, porém deixando um ou ambos em branco (ex: "").
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Email e senha são obrigatórios".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1087" height="669" alt="image" src="https://github.com/user-attachments/assets/f14c5738-9a00-4612-8bf2-7bdcba952a11" />
+
 
 
