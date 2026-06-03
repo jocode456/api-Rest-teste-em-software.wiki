@@ -125,6 +125,7 @@ Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensag
 Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
 
 Evidência: 
-<img width="1093" height="724" alt="image" src="https://github.com/user-attachments/assets/18e83fe8-5f6b-4ce6-afce-6b2c4cc18eda" />
+<img width="1197" height="734" alt="image" src="https://github.com/user-attachments/assets/e0f6cd05-9b8f-488d-b953-5e52a15244ff" />
+
 
 
