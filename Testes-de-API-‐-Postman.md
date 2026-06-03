@@ -91,4 +91,40 @@ Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserçõe
 Evidência:
 <img width="1096" height="746" alt="image" src="https://github.com/user-attachments/assets/60db739c-c15a-46e4-b4bb-f77f84e721e2" />
 
+ID do Teste: CT06
+Funcionalidade: Login de Usuário (POST /login)
+Técnica Aplicada: Tabela de Decisão (Cenário: Credenciais Válidas)
+Objetivo: Verificar se a API autentica corretamente um usuário quando o e-mail e a senha informados correspondem a um registro existente no banco de dados.
+Pré-condições: Servidor rodando; O usuário membro1@email.com com a senha senhaforte123 deve estar cadastrado (criado no CT01).
+
+Passos para Execução:
+
+Enviar requisição POST para /login.
+
+Inserir no formato JSON o e-mail e a senha corretos do usuário.
+
+Resultado Esperado: A API deve retornar o Status Code 200 OK e a mensagem "Login efetuado com sucesso".
+Resultado Obtido: A API retornou 200 OK e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1081" height="654" alt="image" src="https://github.com/user-attachments/assets/a9c747fc-ddd6-4c1b-8c21-8169f016490d" />
+
+ID do Teste: CT07
+Funcionalidade: Login de Usuário (POST /login)
+Técnica Aplicada: Tabela de Decisão (Cenário: E-mail Correto, Senha Incorreta)
+Objetivo: Verificar se a API bloqueia o acesso e retorna erro de credenciais quando o usuário informa um e-mail cadastrado, porém erra a senha.
+Pré-condições: Servidor rodando; O e-mail membro1@email.com deve estar previamente cadastrado no banco de dados.
+
+Passos para Execução:
+
+Enviar requisição POST para /login.
+
+Inserir no formato JSON o e-mail correto do usuário, mas digitar uma senha incorreta (ex: senhaerrada123).
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Credenciais incorretas".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1093" height="724" alt="image" src="https://github.com/user-attachments/assets/18e83fe8-5f6b-4ce6-afce-6b2c4cc18eda" />
+
 
