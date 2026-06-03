@@ -36,3 +36,23 @@ Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserçõe
 Evidência: 
 <img width="1087" height="677" alt="image" src="https://github.com/user-attachments/assets/a7cecc42-6132-4e01-b5fd-53090186d4ed" />
 
+
+ID do Teste: CT03
+Funcionalidade: Cadastro de Usuário (POST /cadastro)
+Técnica Aplicada: Análise de Valor Limite (Dados Inválidos - Tamanho da Senha)
+Objetivo: Verificar se a API rejeita o cadastro e retorna erro quando uma senha inferior ao limite mínimo exigido (8 caracteres) é enviada.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /cadastro.
+
+Inserir no formato JSON um e-mail válido, uma data de nascimento válida, mas uma senha com menos de 8 caracteres (ex: 123).
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Senha inválida".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1092" height="649" alt="image" src="https://github.com/user-attachments/assets/d23fe98d-b996-44f8-abd5-081832ffaa04" />
+
+
