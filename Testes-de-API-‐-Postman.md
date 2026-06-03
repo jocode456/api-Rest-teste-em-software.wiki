@@ -202,6 +202,45 @@ Evidência:
 <img width="1083" height="680" alt="image" src="https://github.com/user-attachments/assets/67dab067-56c2-4732-b362-5e22bad94aa3" />
 
 
+ID do Teste: CT12
+Funcionalidade: Cadastro de Assistido (POST /assistido)
+Técnica Aplicada: Análise de Valor de Borda (Cenário: Valor Abaixo do Limite / Peso Negativo)
+Objetivo: Verificar se a API rejeita o cadastro e retorna erro quando um peso com valor estritamente negativo é enviado.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /assistido.
+
+Inserir no formato JSON um nome e data de nascimento válidos, mas definir o valor do peso como um número negativo (ex: -5.5).
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Peso deve ser maior que zero".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência:
+<img width="1091" height="679" alt="image" src="https://github.com/user-attachments/assets/f6bae978-8e76-4d3c-941a-61d6698bd89e" />
+
+
+ID do Teste: CT13
+Funcionalidade: Cadastro de Assistido (POST /assistido)
+Técnica Aplicada: Partição de Equivalência (Dados Inválidos - Campos Obrigatórios)
+Objetivo: Verificar se a API rejeita o cadastro e retorna erro de validação quando o usuário tenta cadastrar um assistido com o campo "nome" em branco.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /assistido.
+
+Inserir no formato JSON um peso e data de nascimento válidos, mas deixar o campo nome vazio (ex: "").
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Nome muito curto" 
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1089" height="653" alt="image" src="https://github.com/user-attachments/assets/013f0ddd-fe11-4947-9e78-98242b36a806" />
+
+
+
 
 
 
