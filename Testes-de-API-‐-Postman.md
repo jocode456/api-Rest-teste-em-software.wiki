@@ -164,5 +164,44 @@ Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserçõe
 Evidência: 
 <img width="1087" height="669" alt="image" src="https://github.com/user-attachments/assets/f14c5738-9a00-4612-8bf2-7bdcba952a11" />
 
+ID do Teste: CT10
+Funcionalidade: Cadastro de Assistido (POST /assistido)
+Técnica Aplicada: Análise de Valor de Borda (Cenário: Valor Válido / Caminho Feliz)
+Objetivo: Verificar se a API registra um assistido corretamente quando os dados informados são válidos e o peso está dentro do limite aceitável (maior que zero).
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /assistido.
+
+Inserir no formato JSON um nome válido, uma data de nascimento e um peso válido acima de zero (ex: 75.5).
+
+Resultado Esperado: A API deve retornar o Status Code 201 Created e a mensagem "Assistido cadastrado com sucesso".
+Resultado Obtido: A API retornou 201 Created e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1088" height="635" alt="image" src="https://github.com/user-attachments/assets/c321493d-5dc9-4b73-b718-5892366b6e22" />
+
+
+D do Teste: CT11
+Funcionalidade: Cadastro de Assistido (POST /assistido)
+Técnica Aplicada: Análise de Valor de Borda (Cenário: Limite Inválido / Peso Zero)
+Objetivo: Verificar se a API rejeita o cadastro e retorna erro quando o peso informado atinge o limite inferior inválido (zero).
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /assistido.
+
+Inserir no formato JSON um nome e data de nascimento válidos, mas definir o valor do peso exatamente como 0.
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Peso deve ser maior que zero".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1083" height="680" alt="image" src="https://github.com/user-attachments/assets/67dab067-56c2-4732-b362-5e22bad94aa3" />
+
+
+
 
 
