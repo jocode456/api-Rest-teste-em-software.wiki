@@ -240,6 +240,26 @@ Evidência:
 <img width="1089" height="653" alt="image" src="https://github.com/user-attachments/assets/013f0ddd-fe11-4947-9e78-98242b36a806" />
 
 
+ID do Teste: CT14
+Funcionalidade: Painel Administrativo (POST /admin)
+Técnica Aplicada: Tabela de Decisão / Controle de Acesso (Cenário: Acesso Permitido)
+Objetivo: Verificar se a API concede acesso aos recursos restritos quando a requisição é feita por um usuário com o perfil de "Administrador".
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /admin.
+
+Inserir no formato JSON o campo de perfil definido exatamente como "Administrador".
+
+Resultado Esperado: A API deve retornar o Status Code 200 OK e a mensagem "Acesso Liberado" (ou equivalente de sucesso).
+Resultado Obtido: A API retornou 200 OK e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1086" height="690" alt="image" src="https://github.com/user-attachments/assets/4bbfcc61-26a7-48fb-bfeb-3917581412c3" />
+
+
+
 
 
 
