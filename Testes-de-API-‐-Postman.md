@@ -55,4 +55,40 @@ Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserçõe
 Evidência: 
 <img width="1092" height="649" alt="image" src="https://github.com/user-attachments/assets/d23fe98d-b996-44f8-abd5-081832ffaa04" />
 
+ID do Teste: CT04
+Funcionalidade: Cadastro de Usuário (POST /cadastro)
+Técnica Aplicada: Teste de Regra de Negócio / Validação de Integridade (Dado duplicado)
+Objetivo: Verificar se a API impede o cadastro de um novo usuário utilizando um e-mail que já existe no banco de dados.
+Pré-condições: Servidor rodando; O e-mail "membro1@email.com" já deve estar cadastrado no banco de dados (ação realizada no CT01).
+
+Passos para Execução:
+
+Enviar requisição POST para /cadastro.
+
+Inserir no formato JSON o e-mail exato utilizado no CT01 (membro1@email.com), juntamente com uma senha e data válidas.
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Email já cadastrado".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1091" height="678" alt="image" src="https://github.com/user-attachments/assets/b9198084-29cf-4dd6-b070-5ab558eb3c55" />
+
+ID do Teste: CT05
+Funcionalidade: Cadastro de Usuário (POST /cadastro)
+Técnica Aplicada: Partição de Equivalência (Dados Inválidos - Regra de Negócio de Idade)
+Objetivo: Verificar se a API rejeita o cadastro e retorna erro quando uma data de nascimento com padrão inválido/bloqueado pelo sistema é enviada.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /cadastro.
+
+Inserir no formato JSON um e-mail válido, uma senha válida, mas uma data de nascimento simulando o erro da regra de negócio (ex: contendo o ano '1940' ou string inválida).
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request e a mensagem "Data de nascimento inválida".
+Resultado Obtido: A API retornou 400 Bad Request e passou em todas as asserções de teste automatizado.
+
+Evidência:
+<img width="1096" height="746" alt="image" src="https://github.com/user-attachments/assets/60db739c-c15a-46e4-b4bb-f77f84e721e2" />
+
 
