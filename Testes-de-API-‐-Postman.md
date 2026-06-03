@@ -259,8 +259,41 @@ Evidência:
 <img width="1086" height="690" alt="image" src="https://github.com/user-attachments/assets/4bbfcc61-26a7-48fb-bfeb-3917581412c3" />
 
 
+ID do Teste: CT15
+Funcionalidade: Painel Administrativo (POST /admin)
+Técnica Aplicada: Tabela de Decisão / Controle de Acesso (Cenário: Acesso Negado - Perfil Sem Privilégio)
+Objetivo: Verificar se a API bloqueia o acesso a recursos restritos e retorna erro de permissão quando a requisição é feita por um perfil que não possui privilégios administrativos (ex: "Convidado").
+Pré-condições: Servidor rodando.
 
+Passos para Execução:
 
+Enviar requisição POST para /admin.
+
+Inserir no formato JSON o campo de perfil definido como "Convidado".
+
+Resultado Esperado: A API deve retornar o Status Code 403 Forbidden (ou 401 Unauthorized) e a mensagem "Acesso Proibido: Permissão insuficiente".
+Resultado Obtido: A API retornou 403 Forbidden e passou em todas as asserções de teste automatizado.
+
+Evidência:
+<img width="1086" height="675" alt="image" src="https://github.com/user-attachments/assets/dfbc60d1-8739-45d7-a584-e39042f9a43f" />
+
+ID do Teste: CT16
+Funcionalidade: Painel Administrativo (POST /admin)
+Técnica Aplicada: Partição de Equivalência (Cenário: Dados Inválidos / Campo Vazio)
+Objetivo: Verificar se a API bloqueia o acesso e retorna erro de validação quando o usuário tenta acessar a rota restrita enviando o campo de perfil em branco.
+Pré-condições: Servidor rodando.
+
+Passos para Execução:
+
+Enviar requisição POST para /admin.
+
+Inserir no formato JSON o campo de perfil, porém deixando o valor em branco (ex: "").
+
+Resultado Esperado: A API deve retornar o Status Code 400 Bad Request (ou 403 Forbidden) e a mensagem "Acesso proibido: permissão insuficiente".
+Resultado Obtido: A API retornou o erro esperado e passou em todas as asserções de teste automatizado.
+
+Evidência: 
+<img width="1090" height="673" alt="image" src="https://github.com/user-attachments/assets/32ac19f9-4de0-4ae4-9ff7-51f72e9722b3" />
 
 
 
