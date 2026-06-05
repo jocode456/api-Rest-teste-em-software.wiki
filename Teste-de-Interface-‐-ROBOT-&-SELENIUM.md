@@ -380,3 +380,219 @@ python -m robot login.robot
 ### Conclusão
 
 Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de Login de Usuário. Todos os casos de teste foram aprovados, validando os cenários de sucesso, obrigatoriedade de campos, validação de formato de email e tratamento de credenciais incorretas.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Teste Automatizado de Interface — Cadastro de Assistido</h1><h2>Modelagem do Teste — Tabela de Decisão</h2><p><strong>Interface:</strong> Cadastro de Assistido (<code inline="">/cadastro_assistido.html</code>)</p><h3>Tabela de Decisão</h3>
+Condição / Regra | CT01 | CT02 | CT03 | CT04 | CT05 | CT06
+-- | -- | -- | -- | -- | -- | --
+R1 — Nome preenchido | S | N | S | S | S | S
+R2 — Nome com pelo menos 2 caracteres | S | — | S | S | S | N
+R3 — Peso preenchido | S | S | N | S | S | S
+R4 — Data preenchida | S | S | S | N | S | S
+R5 — Data não é futura | S | S | S | S | N | S
+Resultado esperado | Cadastro realizado | Campo obrigatório (nome) | Campo obrigatório (peso) | Campo obrigatório (data) | Data futura inválida | Nome muito curto
+
+<h3>Conclusão</h3><p>Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de Cadastro de Assistido. Todos os casos de teste foram aprovados, validando o preenchimento obrigatório dos campos, a restrição para datas futuras, a validação de tamanho mínimo do nome e o fluxo de cadastro bem-sucedido.</p></body></html><!--EndFragment-->
+</body>
+</html># Teste Automatizado de Interface — Cadastro de Assistido
+
+## Modelagem do Teste — Tabela de Decisão
+
+**Interface:** Cadastro de Assistido (`/cadastro_assistido.html`)
+
+### Tabela de Decisão
+
+| Condição / Regra                      | CT01               | CT02                     | CT03                     | CT04                     | CT05                 | CT06             |
+| ------------------------------------- | ------------------ | ------------------------ | ------------------------ | ------------------------ | -------------------- | ---------------- |
+| R1 — Nome preenchido                  | S                  | N                        | S                        | S                        | S                    | S                |
+| R2 — Nome com pelo menos 2 caracteres | S                  | —                        | S                        | S                        | S                    | N                |
+| R3 — Peso preenchido                  | S                  | S                        | N                        | S                        | S                    | S                |
+| R4 — Data preenchida                  | S                  | S                        | S                        | N                        | S                    | S                |
+| R5 — Data não é futura                | S                  | S                        | S                        | S                        | N                    | S                |
+| **Resultado esperado**                | Cadastro realizado | Campo obrigatório (nome) | Campo obrigatório (peso) | Campo obrigatório (data) | Data futura inválida | Nome muito curto |
+
+### Casos de Teste Derivados da Tabela de Decisão
+
+#### CT01 — Cadastro com dados válidos
+
+| Campo              | Valor         |
+| ------------------ | ------------- |
+| Nome               | João da Silva |
+| Peso               | 70.5          |
+| Data de Nascimento | 15/05/1990    |
+
+**Resultado esperado:** Assistido cadastrado com sucesso.
+
+![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct01_sucesso.png)
+
+#### CT02 — Nome obrigatório
+
+| Campo              | Valor      |
+| ------------------ | ---------- |
+| Nome               | (vazio)    |
+| Peso               | 70.5       |
+| Data de Nascimento | 15/05/1990 |
+
+**Resultado esperado:** Validação nativa do navegador exige preenchimento do campo nome.
+
+![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct02_nome_obrigatorio.png)
+
+#### CT03 — Peso obrigatório
+
+| Campo              | Valor         |
+| ------------------ | ------------- |
+| Nome               | João da Silva |
+| Peso               | (vazio)       |
+| Data de Nascimento | 15/05/1990    |
+
+**Resultado esperado:** Validação nativa do navegador exige preenchimento do campo peso.
+
+![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct03_peso_obrigatorio.png)
+
+#### CT04 — Data obrigatória
+
+| Campo              | Valor         |
+| ------------------ | ------------- |
+| Nome               | João da Silva |
+| Peso               | 70.5          |
+| Data de Nascimento | (vazio)       |
+
+**Resultado esperado:** Validação nativa do navegador exige preenchimento do campo data.
+
+![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct04_data_obrigatoria.png)
+
+#### CT05 — Data futura
+
+| Campo              | Valor         |
+| ------------------ | ------------- |
+| Nome               | João da Silva |
+| Peso               | 70.5          |
+| Data de Nascimento | 01/01/2099    |
+
+**Resultado esperado:** Data de nascimento não pode ser futura.
+
+![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct05_data_futura.png)
+
+#### CT06 — Nome muito curto
+
+| Campo              | Valor      |
+| ------------------ | ---------- |
+| Nome               | A          |
+| Peso               | 70.5       |
+| Data de Nascimento | 15/05/1990 |
+
+**Resultado esperado:** Nome muito curto.
+
+![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct06_nome_curto.png)
+
+---
+
+## Implementação — Robot Framework com SeleniumLibrary
+
+**Suite de Teste:** `assistido.robot`
+
+```robot
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Test Cases ***
+
+ASSISTIDO_CT01 - Deve cadastrar assistido com dados válidos
+    Open Browser    http://localhost:8080/assistido.html    chrome
+    Sleep    1s
+    Input Text        id=assNome    João da Silva
+    Input Text        id=assPeso    70.5
+    Input Text        id=assData    1990-05-15
+    Click Element     id=btnAssistido
+    Sleep    2s
+    Element Text Should Be    id=msgAssistido    Assistido cadastrado com sucesso
+    Capture Page Screenshot    evidencia_ct01_sucesso.png
+    Close Browser
+
+ASSISTIDO_CT02 - Deve validar nome obrigatório
+    Open Browser    http://localhost:8080/assistido.html    chrome
+    Sleep    1s
+    Input Text        id=assPeso    70.5
+    Input Text        id=assData    15-05-1990
+    Click Element     id=btnAssistido
+    Sleep    1s
+    Element Should Be Focused    id=assNome
+    Capture Page Screenshot    evidencia_ct02_nome_obrigatorio.png
+    Close Browser
+
+ASSISTIDO_CT03 - Deve validar peso obrigatório
+    Open Browser    http://localhost:8080/assistido.html    chrome
+    Sleep    1s
+    Input Text        id=assNome    João da Silva
+    Input Text        id=assData    15-05-1990
+    Click Element     id=btnAssistido
+    Sleep    1s
+    Element Should Be Focused    id=assPeso
+    Capture Page Screenshot    evidencia_ct03_peso_obrigatorio.png
+    Close Browser
+
+ASSISTIDO_CT04 - Deve validar data obrigatória
+    Open Browser    http://localhost:8080/assistido.html    chrome
+    Sleep    1s
+    Input Text        id=assNome    João da Silva
+    Input Text        id=assPeso    70.5
+    Click Element     id=btnAssistido
+    Sleep    1s
+    Element Should Be Focused    id=assData
+    Capture Page Screenshot    evidencia_ct04_data_obrigatoria.png
+    Close Browser
+
+ASSISTIDO_CT05 - Deve validar data futura
+    Open Browser    http://localhost:8080/assistido.html    chrome
+    Sleep    1s
+    Input Text        id=assNome    João da Silva
+    Input Text        id=assPeso    70.5
+    Input Text        id=assData    01-01-2099
+    Click Element     id=btnAssistido
+    Sleep    2s
+    Element Text Should Be    id=msgAssistido    Data de nascimento não pode ser futura
+    Capture Page Screenshot    evidencia_ct05_data_futura.png
+    Close Browser
+
+ASSISTIDO_CT06 - Deve validar nome muito curto
+    Open Browser    http://localhost:8080/assistido.html    chrome
+    Sleep    1s
+    Input Text        id=assNome    A
+    Input Text        id=assPeso    70.5
+    Input Text        id=assData    15-05-1990
+    Click Element     id=btnAssistido
+    Sleep    2s
+    Element Text Should Be    id=msgAssistido    Nome muito curto
+    Capture Page Screenshot    evidencia_ct06_nome_curto.png
+    Close Browser
+```
+
+### Resultados da Execução
+
+| Caso de Teste           | Resultado Esperado                     | Resultado Obtido                       | Status     |
+| ----------------------- | -------------------------------------- | -------------------------------------- | ---------- |
+| CT01 — Cadastro válido  | Assistido cadastrado com sucesso       | Assistido cadastrado com sucesso       | ✅ Aprovado |
+| CT02 — Nome obrigatório | Validação nativa do navegador          | Validação nativa do navegador          | ✅ Aprovado |
+| CT03 — Peso obrigatório | Validação nativa do navegador          | Validação nativa do navegador          | ✅ Aprovado |
+| CT04 — Data obrigatória | Validação nativa do navegador          | Validação nativa do navegador          | ✅ Aprovado |
+| CT05 — Data futura      | Data de nascimento não pode ser futura | Data de nascimento não pode ser futura | ✅ Aprovado |
+| CT06 — Nome muito curto | Nome muito curto                       | Nome muito curto                       | ✅ Aprovado |
+
+### Arquivos de Evidência da Execução
+
+| Arquivo     | Descrição                               | Link                             |
+| ----------- | --------------------------------------- | -------------------------------- |
+| report.html | Resumo executivo da execução dos testes | [[Abrir report.html](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/report.html)] |
+| log.html    | Log detalhado da execução dos testes    | [[Abrir log.html](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/log.html)]       |
+| output.xml  | Resultado bruto da execução dos testes  | [[Abrir output.xml](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/output.xml)]  |
+
+### Resumo dos Resultados
+
+| Total de testes | Aprovados | Reprovados |
+| --------------- | --------- | ---------- |
+| 6               | 6         | 0          |
+
+### Conclusão
+
+Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de Cadastro de Assistido. Todos os casos de teste foram aprovados, validando o preenchimento obrigatório dos campos, a restrição para datas futuras, a validação de tamanho mínimo do nome e o fluxo de cadastro bem-sucedido.
