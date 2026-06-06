@@ -1,7 +1,3 @@
-## PARTE 1 — Requisitos de Sistema (Regras de Negócio)
-
----
-
 ### BVA-001 — Janela de Antecipação de Medicamento
 
 **Rastreabilidade:** RdN04 — Janela de Segurança de Medicamentos
@@ -283,11 +279,6 @@
 | **Status** | ☐ Pendente / ☐ Passou / ☐ Falhou |
 |---|---|
 
----
-
-## PARTE 2 — Requisitos Funcionais
-
----
 
 ### BVA-009 — Comprimento do Nome do Assistido
 
