@@ -1,6 +1,3 @@
-# Casos de Teste — Análise de Valor de Borda (BVA)
-## Sistema: HealthTrack — Organização de Cuidados Compartilhados
-
 ## PARTE 1 — Requisitos de Sistema (Regras de Negócio)
 
 ---
