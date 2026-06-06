@@ -2,12 +2,12 @@
 
 ### TC-001 – Validação de formato de E-mail no Login
 
-| # | Partição | Intervalo / Condição | Classificação |
-|---|-----------|---------------------|---------------|
-| P1 | E-mail válido | Contém usuário, @ e domínio (ex: usuario@email.com) | Válida |
-| P2 | Sem @ | usuarioemail.com | Inválida |
-| P3 | Sem domínio | usuario@ | Inválida |
-| P4 | Campo vazio | "" | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | E-mail válido | Contém usuário, @ e domínio | Válida | usuario@email.com |
+| P2 | E-mail sem @ | Endereço sem @ | Inválida | usuarioemail.com |
+| P3 | E-mail sem domínio | Domínio ausente | Inválida | usuario@ |
+| P4 | Campo vazio | Nenhum valor informado | Inválida | "" |  
 
 Nome do Teste: Validação de formato de E-mail no Login  
 Técnica Aplicada: Partição de Equivalência  
@@ -26,11 +26,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-002  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Dosagem preenchida | Valor e unidade informados | Válida |
-| P2 | Sem dosagem | Campo vazio | Inválida |
-| P3 | Sem unidade | Apenas valor numérico | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Dosagem preenchida | Valor e unidade informados | Válida | 500 mg |
+| P2 | Sem dosagem | Campo vazio | Inválida | "" |
+| P3 | Sem unidade | Apenas valor numérico | Inválida | 500 |  
 
 Nome do Teste: Validação de Dosagem de Medicamento   
 Técnica Aplicada: Partição de Equivalência   
@@ -49,11 +49,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-003  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Data passada | Menor que a data atual | Válida |
-| P2 | Data atual | Igual à data atual | Válida |
-| P3 | Data futura | Maior que a data atual | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Data passada | Menor que a data atual | Válida | 10/05/1950 |
+| P2 | Data atual | Igual à data atual | Válida | Hoje |
+| P3 | Data futura | Maior que a data atual | Inválida | 01/01/2050 |    
 
 Nome do Teste: Cadastro de Data de Nascimento do Assistido  
 Técnica Aplicada: Partição de Equivalência  
@@ -72,11 +72,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-004  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Formato permitido | JPG, PNG ou PDF | Válida |
-| P2 | Formato executável | EXE, BAT, MSI | Inválida |
-| P3 | Arquivo corrompido | Não pode ser aberto | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Formato permitido | JPG, PNG ou PDF | Válida | exame.png |
+| P2 | Formato executável | EXE, BAT, MSI | Inválida | virus.exe |
+| P3 | Arquivo corrompido | Arquivo ilegível | Inválida | imagem_corrompida.jpg |    
 
 Nome do Teste: Formato de Imagem de Exames (Upload)  
 Técnica Aplicada: Partição de Equivalência  
@@ -95,11 +95,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-005  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Senha forte | Atende aos requisitos definidos | Válida |
-| P2 | Senha fraca | Menos de 8 caracteres | Inválida |
-| P3 | Campo vazio | Nenhum valor informado | Inválida |  
+| Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Senha forte | Atende aos requisitos | Válida | Senha@123 |
+| P2 | Senha fraca | Menos de 8 caracteres | Inválida | 12345 |
+| P3 | Campo vazio | Sem senha | Inválida | "" |    
 
 Nome do Teste: Validação de Senha Forte no Cadastro  
 Técnica Aplicada: Partição de Equivalência  
@@ -118,11 +118,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
  
 ### TC-006  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Horário válido | Entre 00:00 e 23:59 | Válida |
-| P2 | Horário inválido | Maior que 23:59 | Inválida |
-| P3 | Campo vazio | Sem horário informado | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Horário válido | Entre 00:00 e 23:59 | Válida | 14:30 |
+| P2 | Horário inválido | Acima de 23:59 | Inválida | 25:99 |
+| P3 | Campo vazio | Sem horário informado | Inválida | "" |   
 
 Nome do Teste: Agendamento de Horário de Medicamento  
 Técnica Aplicada: Partição de Equivalência   
@@ -141,11 +141,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-007  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Nota válida | Dentro do limite permitido | Válida |
-| P2 | Nota vazia | Sem conteúdo | Inválida |
-| P3 | Nota excessiva | Acima do limite permitido | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Nota válida | Dentro do limite permitido | Válida | "Paciente está bem." |
+| P2 | Nota vazia | Sem conteúdo | Inválida | "" |
+| P3 | Nota excessiva | Acima do limite permitido | Inválida | Texto com milhares de caracteres |    
 
 Nome do Teste: Limite de Tamanho de Notas do Diário  
 Técnica Aplicada: Partição de Equivalência  
@@ -164,11 +164,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-008  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Nome válido | Entre 2 e 100 caracteres | Válida |
-| P2 | Nome curto | Menos de 2 caracteres | Inválida |
-| P3 | Nome longo | Mais de 100 caracteres | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Nome válido | Entre 2 e 100 caracteres | Válida | Maria Silva |
+| P2 | Nome curto | Menos de 2 caracteres | Inválida | A |
+| P3 | Nome longo | Mais de 100 caracteres | Inválida | Nome com mais de 100 caracteres |   
 
 Nome do Teste: Validação de Tamanho do Nome do Assistido  
 Técnica Aplicada: Partição de Equivalência   
@@ -187,10 +187,10 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-009  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Perfil selecionado | Administrador ou Cuidador | Válida |
-| P2 | Sem perfil | Nenhuma opção selecionada | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Perfil selecionado | Administrador ou Cuidador | Válida | Administrador |
+| P2 | Sem perfil | Nenhuma opção selecionada | Inválida | "" |    
 
 Nome do Teste: Atribuição de Perfil de Usuário   
 Técnica Aplicada: Partição de Equivalência  
@@ -209,10 +209,10 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-010  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Unidade informada | mg, ml, gotas ou comprimido | Válida |
-| P2 | Unidade ausente | Campo não preenchido | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Unidade informada | mg, ml, gotas ou comprimido | Válida | 10 ml |
+| P2 | Unidade ausente | Campo vazio | Inválida | 10 |   
 
 Nome do Teste: Obrigatoriedade de Unidade de Medida   
 Técnica Aplicada: Partição de Equivalência  
@@ -231,11 +231,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-011  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Muito antecipado | Mais de 30 min antes do horário agendado | Inválida |
-| P2 | Dentro da janela permitida | De 0 a 30 min antes do horário agendado | Válida |
-| P3 | No horário ou após | Igual ou posterior ao horário agendado | Válida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Muito antecipado | Mais de 30 min antes do horário | Inválida | Agendado 10:00 → Confirmado 09:20 |
+| P2 | Dentro da janela permitida | Até 30 min antes | Válida | Agendado 10:00 → Confirmado 09:35 |
+| P3 | No horário ou após | Igual ou posterior ao horário | Válida | Agendado 10:00 → Confirmado 10:00 |   
 
 Nome do Teste: Restrição de Tempo para Antecipar Medicamento  
 Técnica Aplicada: Partição de Equivalência  
@@ -253,10 +253,10 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-012  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Registro recente | Até 1 hora após criação | Válida |
-| P2 | Registro protegido | Mais de 1 hora após criação | Inválida | 
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Registro recente | Até 1 hora após criação | Válida | Nota criada há 30 min |
+| P2 | Registro protegido | Mais de 1 hora após criação | Inválida | Nota criada há 2 horas |  
 
 Nome do Teste: Bloqueio de Imutabilidade do Histórico  
 Técnica Aplicada: Partição de Equivalência  
@@ -274,11 +274,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-013  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Telefone válido | Formato nacional válido | Válida |
-| P2 | Telefone incompleto | Menos dígitos que o esperado | Inválida |
-| P3 | Telefone vazio | Sem valor informado | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Telefone válido | Formato nacional válido | Válida | (61) 99999-9999 |
+| P2 | Telefone incompleto | Menos dígitos que o esperado | Inválida | 99999 |
+| P3 | Telefone vazio | Sem valor informado | Inválida | "" |    
 
 Nome do Teste: Formato de Telefone para Cuidador  
 Técnica Aplicada: Partição de Equivalência  
@@ -296,10 +296,10 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-014  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | E-mail cadastrado | Existe no banco de dados | Válida |
-| P2 | E-mail inexistente | Não encontrado no sistema | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | E-mail cadastrado | Existe no banco | Válida | joao@email.com |
+| P2 | E-mail inexistente | Não encontrado no sistema | Inválida | inexistente@email.com |   
 
 Nome do Teste: Tratamento de E-mail de Recuperação Inexistente  
 Técnica Aplicada: Partição de Equivalência  
@@ -318,11 +318,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-015  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Peso positivo | Maior que 0 kg | Válida |
-| P2 | Peso igual a zero | 0 kg | Inválida |
-| P3 | Peso negativo | Menor que 0 kg | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Peso positivo | Maior que 0 kg | Válida | 70 kg |
+| P2 | Peso igual a zero | Igual a 0 kg | Inválida | 0 kg |
+| P3 | Peso negativo | Menor que 0 kg | Inválida | -10 kg |  
 
 Nome do Teste: Validação do Campo de Peso do Assistido  
 Técnica Aplicada: Partição de Equivalência  
@@ -341,11 +341,11 @@ Status da Execução: [ ] Pendente / [ ] Passou / [ ] Falhou
 
 ### TC-016  
 
-| # | Partição | Intervalo | Classificação |
-|---|---|---|---|
-| P1 | Frequência válida | Dentro da faixa permitida | Válida |
-| P2 | Frequência negativa | Menor que 0 | Inválida |
-| P3 | Frequência extremamente alta | Acima da faixa permitida | Inválida |  
+| # | Partição | Intervalo | Classificação | Exemplos de Teste |
+|---|---|---|---|---|
+| P1 | Frequência válida | Dentro da faixa normal | Válida | 80 bpm |
+| P2 | Frequência negativa | Menor que 0 | Inválida | -20 bpm |
+| P3 | Frequência extremamente alta | Acima da faixa aceitável | Inválida | 300 bpm |  
 
 Nome do Teste: Registro de Frequência Cardíaca (Sinais Vitais)    
 Técnica Aplicada: Partição de Equivalência  
