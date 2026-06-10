@@ -16,6 +16,8 @@
 
 ### Casos de Teste Derivados da Tabela de Decisão
 
+### Alice Freire <hr>
+
 #### CT01 — Cadastro com dados válidos
 | Campo | Valor |
 |---|---|
@@ -38,6 +40,8 @@
 
 ![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/7bd94a8bfc25bc5a5b088d6618d55cedd35b13f7/testes/interface/cadastro/evidencia_ct02_email_obrigatorio.png)
 
+### Joaquim Campos <hr>
+
 #### CT03 — Senha obrigatória
 | Campo | Valor |
 |---|---|
@@ -59,6 +63,8 @@
 **Resultado esperado:** Senha inválida.
 
 ![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/7bd94a8bfc25bc5a5b088d6618d55cedd35b13f7/testes/interface/cadastro/evidencia_ct04_senha_invalida.png)
+
+### Emanuele Santos <hr>
 
 #### CT05 — Email inválido
 | Campo | Valor |
@@ -223,6 +229,8 @@ Interface:** Login de Usuário (`/login.html`)
 
 ![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/7bd94a8bfc25bc5a5b088d6618d55cedd35b13f7/testes/interface/login/evidencia_ct01_login_sucesso.png)
 
+### Samuel Vinente <hr>
+
 #### CT02 — Email obrigatório
 
 | Campo | Valor    |
@@ -244,6 +252,8 @@ Interface:** Login de Usuário (`/login.html`)
 **Resultado esperado:** Validação nativa do navegador exige preenchimento do campo senha.
 
 ![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/7bd94a8bfc25bc5a5b088d6618d55cedd35b13f7/testes/interface/login/evidencia_ct03_senha_obrigatoria.png)
+
+### Abraão Dias <hr>
 
 #### CT04 — Email inválido
 
@@ -414,6 +424,8 @@ Resultado esperado | Cadastro realizado | Campo obrigatório (nome) | Campo obri
 
 ### Casos de Teste Derivados da Tabela de Decisão
 
+### Pedro Ramos Motta <hr>
+
 #### CT01 — Cadastro com dados válidos
 
 | Campo              | Valor         |
@@ -438,6 +450,8 @@ Resultado esperado | Cadastro realizado | Campo obrigatório (nome) | Campo obri
 
 ![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct02_nome_obrigatorio.png)
 
+### Pedro Henrique Gerheim <hr>
+
 #### CT03 — Peso obrigatório
 
 | Campo              | Valor         |
@@ -461,6 +475,8 @@ Resultado esperado | Cadastro realizado | Campo obrigatório (nome) | Campo obri
 **Resultado esperado:** Validação nativa do navegador exige preenchimento do campo data.
 
 ![alt](https://github.com/jocode456/api-Rest-teste-em-software/blob/37e5ea637035f5b0537e473eab700c22b622165a/testes/interface/assistido/evidencia_ct04_data_obrigatoria.png)
+
+### João Victor da Silva <hr>
 
 #### CT05 — Data futura
 
